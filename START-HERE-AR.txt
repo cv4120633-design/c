@@ -1,0 +1,22 @@
+NOVA CLIENT — GitHub cloud build quick start (Arabic)
+
+لا تحتاج إلى تثبيت Visual Studio أو .NET SDK أو Inno Setup على جهازك.
+سيتم البناء على خوادم GitHub Actions بنظام Windows.
+
+1) افتح github.com وسجّل الدخول.
+2) أنشئ مستودعًا جديدًا (New repository)، واجعله Private إن رغبت.
+3) افتح المستودع ثم Add file > Upload files.
+4) فك ضغط هذا الملف على جهازك، ثم ارفع كل ما بداخل المجلد مباشرة إلى جذر المستودع.
+   مهم: يجب رفع مجلد .github أيضًا؛ فهو يحتوي على ملف البناء التلقائي.
+   لا ترفع مجلد NOVAClient الخارجي كطبقة إضافية، ولا ترفع ZIP نفسه فقط.
+5) اضغط Commit changes.
+6) افتح تبويب Actions وفعّل workflows إن ظهرت رسالة تطلب ذلك.
+7) اختر Build NOVA Client for Windows ثم Run workflow.
+8) افتح عملية البناء وانتظر حتى تنتهي. عند النجاح ستجد Artifact باسم
+   NOVAClient-Windows-x64؛ نزّله وافتحه، وستجد NOVAClientSetup.exe داخله.
+
+إذا فشل البناء: افتح المهمة الحمراء (build) ثم أول خطوة حمراء، وانسخ رسالة الخطأ كاملة.
+لا تعتبر التطبيق أو المثبّت مجرّبًا قبل نجاح البناء وتشغيله فعلًا على Windows.
+
+ملاحظات: هذه النسخة تطويرية مبكرة. تسجيل Microsoft، وFabric/Forge/NeoForge/Quilt،
+وMod Hub وSkin Studio وHUD ليست منفّذة في هذه النسخة.
